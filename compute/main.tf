@@ -28,7 +28,8 @@ resource "google_compute_instance" "vm" {
       scopes = ["cloud-platform"]
     }
   }
-}
-metadata = {
-  ssh-keys = "ansible:${var.ansible_ssh_public_key}"
+
+  metadata = {
+    ssh-keys = "ansible:${var.ansible_ssh_public_key}"
+  }
 }
