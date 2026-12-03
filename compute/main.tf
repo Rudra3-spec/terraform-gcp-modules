@@ -29,3 +29,6 @@ resource "google_compute_instance" "vm" {
     }
   }
 }
+metadata = {
+  ssh-keys = "ansible:${var.ansible_ssh_public_key}"
+}
